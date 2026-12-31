@@ -93,5 +93,13 @@
       <pubDate>Fri, 13 Nov 2026 19:10:00 +0100</pubDate>
       <enclosure url="https://github.com/christianmueller1970-oss/Skywave-releases/releases/download/v0.8.0/Skywave-0.8.0.dmg" sparkle:edSignature="StyzXMeCEH8tJ7C+XwpzDWAFLqurg1TL9jJiUmioSus/R7o/yNXgxft7yaT8G1t0hTSlHMtYuQt24VhpkceWAg==" length="8068189" type="application/octet-stream" />
     </item>
+    <item>
+      <title>Version 0.8.1</title>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 31 Dec 2026 22:45:55 +0100</pubDate>
+      <enclosure url="https://github.com/christianmueller1970-oss/Skywave-releases/releases/download/v0.8.1/Skywave-0.8.1.dmg" sparkle:edSignature="p+xUUFDGMk10jY0hwGkukYvnLwYZbBcZJnY+fPe4bauI8KnOIx6BXH6y3frVYytCDYsCER3ruRMf+L4wFPxDBA==" length="8071683" type="application/octet-stream" />
+    </item>
   </channel>
 </rss>
